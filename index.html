@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrendBot</title>
+    <meta
+      name="description"
+      content="Få reda på de största trenderna först, agera innan konkurrenterna och posta med bättre timing med TrendBot."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">TB</span>
+            <span>TrendBot</span>
+          </div>
+          <div class="topbar-links">
+            <div class="topbar-controls">
+              <button class="control-button" id="language-toggle" type="button" aria-label="Switch to English" title="Switch to English">
+                <span aria-hidden="true">🇺🇸</span>
+              </button>
+              <button class="control-button" id="theme-toggle" type="button" aria-label="Växla mörkt läge" title="Växla mörkt läge">
+                <span aria-hidden="true">◐</span>
+              </button>
+            </div>
+            <a
+              class="ghost-link topbar-highlight"
+              href="#"
+              id="free-version-link"
+              data-i18n="freeVersionLink"
+            >
+              Prova vår gratisversion
+            </a>
+            <a class="ghost-link" href="nyheter.html" data-i18n="newsLink">Nyheter</a>
+            <a class="ghost-link" href="#pricing" data-i18n="seePlans">Se paket</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid reveal-group">
+          <section class="hero-copy reveal reveal-left">
+            <p class="eyebrow" data-i18n="heroEyebrow">Sluta posta för sent</p>
+            <h1 data-i18n="heroTitle">Få reda på de största trenderna först.</h1>
+            <p class="sublede" data-i18n="heroSublede">Medan intresset fortfarande är som störst.</p>
+            <p class="lede" data-i18n="heroLede">
+              De flesta ser trenden när den redan är gammal. TrendBot
+              hjälper dig upptäcka vad som växer snabbast just nu så att du kan
+              agera tidigare, välja bättre vinkel och posta medan intresset
+              fortfarande stiger.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#checkout" data-i18n="heroCta">Säkra din åtkomst</a>
+            </div>
+            <ul class="trust-list">
+              <li data-i18n="trust1">Se vilka ämnen som exploderar innan de blir uttjatade</li>
+              <li data-i18n="trust2">Slipp gissa vad som är värt att posta idag</li>
+              <li data-i18n="trust3">Agera snabbare än konton som alltid kommer för sent</li>
+            </ul>
+          </section>
+
+          <aside class="hero-panel reveal reveal-right reveal-delay-1">
+            <div class="panel-card panel-card-main float-card">
+              <p class="panel-label" data-i18n="panelLabel">Det du vill veta först</p>
+              <h2 data-i18n="panelTitle">Redo att agera</h2>
+              <div class="trend-item">
+                <span class="trend-rank">01</span>
+                <div>
+                  <p class="trend-title" data-i18n="trendTitle1">Vem hakar på?</p>
+                  <p class="trend-copy" data-i18n="trendCopy1">
+                    27 omnämnanden, 2 källor, poäng 100.0 och direkt länk till
+                    ämnet.
+                  </p>
+                </div>
+              </div>
+              <div class="trend-item">
+                <span class="trend-rank">02</span>
+                <div>
+                  <p class="trend-title" data-i18n="trendTitle2">Hetaste omnämnandena senaste 60 min</p>
+                  <p class="trend-copy" data-i18n="trendCopy2">
+                    Se vad som tar fart nu, inte vad alla redan hunnit prata sönder.
+                  </p>
+                </div>
+              </div>
+              <div class="trend-item">
+                <span class="trend-rank">03</span>
+                <div>
+                  <p class="trend-title" data-i18n="trendTitle3">Post AI med nivåstyrd kvot</p>
+                  <p class="trend-copy" data-i18n="trendCopy3">
+                    Få snabb riktning för vad du ska posta när du inte har råd
+                    att tveka.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card panel-card-accent float-card float-card-delay">
+              <p class="panel-label" data-i18n="speedLabel">Byggt för fart</p>
+              <p class="metric">2</p>
+              <p class="metric-caption" data-i18n="speedCopy">
+                nivåer för team som vill agera snabbare utan mer manuellt jobb
+              </p>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section reveal-group" id="offer">
+          <div class="section-heading reveal reveal-up">
+            <p class="eyebrow" data-i18n="problemEyebrow">Problemet</p>
+            <h2 data-i18n="problemTitle">Om du ser trenden för sent är den redan mindre värd</h2>
+          </div>
+          <div class="offer-grid">
+            <article class="info-card reveal reveal-up">
+              <h3 data-i18n="problemCard1Title">Du tappar timing</h3>
+              <p data-i18n="problemCard1Copy">
+                När du måste leta mellan flera källor hinner intresset svalna
+                innan du ens vet vad du borde agera på.
+              </p>
+            </article>
+            <article class="info-card reveal reveal-up reveal-delay-1">
+              <h3 data-i18n="problemCard2Title">Du gissar för mycket</h3>
+              <p data-i18n="problemCard2Copy">
+                Utan tydliga signaler blir det lätt att posta något som känns
+                okej men inte träffar när det verkligen gäller.
+              </p>
+            </article>
+            <article class="info-card reveal reveal-up reveal-delay-2">
+              <h3 data-i18n="problemCard3Title">Du jobbar långsammare än nödvändigt</h3>
+              <p data-i18n="problemCard3Copy">
+                Ju mer tid som går till research, desto mindre tid återstår för
+                att faktiskt publicera något medan momentum finns kvar.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal-group" id="features">
+          <div class="section-heading reveal reveal-up">
+            <p class="eyebrow" data-i18n="solutionEyebrow">Lösningen</p>
+            <h2 data-i18n="solutionTitle">TrendBot samlar signalerna först så att du kan agera medan andra fortfarande letar</h2>
+          </div>
+          <div class="offer-grid">
+            <article class="info-card reveal reveal-up">
+              <h3 data-i18n="solutionCard1Title">Se de största trenderna först</h3>
+              <p data-i18n="solutionCard1Copy">
+                Dagens topp 10 och hetaste omnämnandena visar direkt vad som växer
+                snabbast så att du kan prioritera rätt på några minuter.
+              </p>
+            </article>
+            <article class="info-card reveal reveal-up reveal-delay-1">
+              <h3 data-i18n="solutionCard2Title">Välj rätt vinkel snabbare</h3>
+              <p data-i18n="solutionCard2Copy">
+                Kategorier på uppgång, ämneskluster, Vad Folk Tycker,
+                trendgrafer, senaste observationer och daglig utveckling ger
+                dig kontexten som gör att du slipper posta på chans.
+              </p>
+            </article>
+            <article class="info-card reveal reveal-up reveal-delay-2">
+              <h3 data-i18n="solutionCard3Title">Gå från signal till post utan friktion</h3>
+              <p data-i18n="solutionCard3Copy">
+                När signalen redan är sorterad blir det enklare att fatta beslut
+                snabbt och publicera innan fönstret stängs.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal-group" id="showcase">
+          <div class="showcase-card reveal reveal-up">
+            <div class="showcase-copy">
+              <p class="eyebrow">Inifrån TrendBot</p>
+              <h2>Se dashboarden där du upptäcker vad som rör sig just nu.</h2>
+              <p class="section-copy">
+                Följ signalerna, få överblick snabbare och se vilka ämnen som
+                förtjänar din uppmärksamhet innan de känns gamla.
+              </p>
+            </div>
+            <figure class="mockup-card">
+              <div class="mockup-frame mockup-frame-small">
+                <img
+                  src="assets/images/tbmockup2-mb.jpg"
+                  alt="TrendBot på laptop"
+                  class="mockup-image"
+                />
+              </div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section reveal-group" id="pricing">
+          <div class="section-heading reveal reveal-up">
+            <p class="eyebrow" data-i18n="pricingEyebrow">Priser</p>
+            <h2 data-i18n="pricingTitle">Välj nivån som hjälper dig agera snabbare redan idag</h2>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card reveal reveal-up">
+              <p class="price-tier" data-i18n="planStart">Start</p>
+              <p class="price-value">399 kr<span>/mån</span></p>
+              <ul class="feature-list">
+                <li data-i18n="startFeature1">För dig som vill sluta missa uppenbara trendlägen</li>
+                <li data-i18n="startFeature2">Dagens topp 10 och hetaste omnämnandena</li>
+                <li data-i18n="startFeature3">Ämnesvyn och Sverigefilter</li>
+                <li data-i18n="startFeature4">Post AI: 1 snabb fråga per dag</li>
+              </ul>
+              <a class="button tertiary" href="#checkout" data-plan="Start" data-i18n="chooseStart">
+                Välj Start
+              </a>
+            </article>
+
+            <article class="price-card featured reveal reveal-up reveal-delay-1">
+              <p class="badge" data-i18n="mostChosen">Mest vald</p>
+              <p class="price-tier" data-i18n="planPro">Pro</p>
+              <p class="price-value">799 kr<span>/mån</span></p>
+              <ul class="feature-list">
+                <li data-i18n="proFeature1">För team som vill ligga före oftare</li>
+                <li data-i18n="proFeature2">Bilder och Global / Amerika</li>
+                <li data-i18n="proFeature3">Avancerade analyskort och djupare kontext</li>
+                <li data-i18n="proFeature4">Post AI: 5 frågor per dag</li>
+              </ul>
+              <a class="button primary" href="#checkout" data-plan="Pro" data-i18n="choosePro">
+                Välj Pro
+              </a>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="section section-dark reveal-group" id="process">
+          <div class="section-heading reveal reveal-up">
+            <p class="eyebrow" data-i18n="howEyebrow">Så fungerar det</p>
+            <h2 data-i18n="howTitle">Fyra steg från sen reaktion till snabbare publicering</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-step reveal reveal-up">
+              <span>01</span>
+              <h3 data-i18n="step1Title">Upptäck det tidigt</h3>
+              <p data-i18n="step1Copy">
+                Börja med Dagens topp 10 och hetaste omnämnandena för att se
+                vad som tar fart innan det känns uppenbart för alla andra.
+              </p>
+            </article>
+            <article class="timeline-step reveal reveal-up reveal-delay-1">
+              <span>02</span>
+              <h3 data-i18n="step2Title">Förstå varför det rör sig</h3>
+              <p data-i18n="step2Copy">
+                Lås upp fler scopes, Bilder och djupare analyskort när du
+                behöver mer än bara en rubrik för att fatta rätt beslut.
+              </p>
+            </article>
+            <article class="timeline-step reveal reveal-up reveal-delay-2">
+              <span>03</span>
+              <h3 data-i18n="step3Title">Bestäm vad du ska posta</h3>
+              <p data-i18n="step3Copy">
+                Använd Post AI för att få snabb riktning när du vill gå från
+                trend till innehåll utan att fastna i tvekan.
+              </p>
+            </article>
+            <article class="timeline-step reveal reveal-up reveal-delay-3">
+              <span>04</span>
+              <h3 data-i18n="step4Title">Publicera medan det fortfarande är hett</h3>
+              <p data-i18n="step4Copy">
+                När researchen redan är gjord kan du publicera snabbare, få
+                bättre timing och ta mer av räckvidden medan den finns.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal-group" id="checkout">
+          <div class="section-heading reveal reveal-up">
+            <p class="eyebrow" data-i18n="nextEyebrow">Ta nästa steg</p>
+            <h2 data-i18n="nextTitle">Välj din nivå och säkra snabbare tillgång till rätt signaler</h2>
+            <p class="section-copy" data-i18n="nextCopy">
+              När du väl har rätt signaler i tid blir det enklare att posta med
+              bättre timing, mindre gissning och högre tempo.
+            </p>
+          </div>
+          <div class="checkout-card reveal reveal-up reveal-delay-1">
+            <div>
+              <p class="checkout-label" data-i18n="selectedPlanLabel">Vald plan</p>
+              <p class="checkout-plan" id="selected-plan">Pro</p>
+            </div>
+            <div class="checkout-actions">
+              <a class="button primary" id="buy-link" href="#" data-i18n="buyButton">
+                Fortsätt och köp
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p class="footer-copy" data-i18n="footerCopy">© 2026 TrendBot. Alla rättigheter förbehållna.</p>
+        <div class="footer-links">
+          <a href="nyheter.html" data-i18n="newsLink">Nyheter</a>
+          <a href="integritetspolicy.html" data-i18n="privacyLink">Integritetspolicy</a>
+          <a href="cookies.html" data-i18n="cookiesLink">Cookies</a>
+        </div>
+      </footer>
+    </div>
+
+    <div class="cookie-banner" id="cookie-banner" aria-hidden="true">
+      <div class="cookie-copy">
+        <p class="cookie-title" data-i18n="cookieTitle">Vi använder cookies</p>
+        <p class="cookie-text">
+          <span data-i18n="cookieIntro">Vi använder endast enkel lokal lagring för att komma ihåg att du har stängt den här informationsbannern. Läs mer i vår</span>
+          <a href="cookies.html" data-i18n="cookiePolicyWord">cookiepolicy</a>
+          <span data-i18n="cookieAnd">och</span>
+          <a href="integritetspolicy.html" data-i18n="privacyWord">integritetspolicy</a>.
+        </p>
+      </div>
+      <div class="cookie-actions">
+        <button class="button primary" id="cookie-acknowledge" type="button" data-i18n="cookieButton">
+          Okej
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-backdrop" id="waitlist-modal" aria-hidden="true">
+      <div
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="waitlist-title"
+        aria-describedby="waitlist-description"
+      >
+        <button class="modal-close" id="waitlist-close" aria-label="Stäng">
+          ×
+        </button>
+        <p class="modal-eyebrow" data-i18n="waitlistEyebrow">Hoppsan...</p>
+        <h2 id="waitlist-title" data-i18n="waitlistTitle">Betalfunktionerna fungerar inte just nu.</h2>
+        <p class="modal-subtitle" id="waitlist-plan-copy">
+          Du har valt Pro.
+        </p>
+        <p class="modal-description" id="waitlist-description" data-i18n="waitlistDescription">
+          Vi öppnar köp snart. Gå med i emaillistan så får du reda på direkt
+          när vi släpper betalning, öppnar fler platser och gör dashboarden
+          tillgänglig för fler.
+        </p>
+        <div class="modal-actions">
+          <a
+            class="button primary"
+            href="https://tally.so/r/ob5QkM"
+          >
+            <span data-i18n="waitlistJoin">Gå med i emaillistan</span>
+          </a>
+          <button class="button secondary" id="waitlist-dismiss" type="button" data-i18n="closeButton">
+            Stäng
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop prompt-backdrop" id="email-prompt-modal" aria-hidden="true">
+      <div
+        class="modal-card prompt-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="email-prompt-title"
+        aria-describedby="email-prompt-description"
+      >
+        <button class="modal-close" id="email-prompt-close" aria-label="Stäng">
+          ×
+        </button>
+        <p class="modal-eyebrow" data-i18n="emailEyebrow">Missa inte nästa steg</p>
+        <h2 id="email-prompt-title" data-i18n="emailTitle">Gå med i emaillistan för nästa uppdateringar.</h2>
+        <p class="modal-description" id="email-prompt-description" data-i18n="emailDescription">
+          Få reda på när nya funktioner, fler platser och nästa version av
+          TrendBot släpps.
+        </p>
+        <div class="modal-actions">
+          <a
+            class="button primary"
+            href="https://tally.so/r/ob5QkM"
+          >
+            <span data-i18n="emailJoin">Gå med i emaillistan</span>
+          </a>
+          <button class="button secondary" id="email-prompt-dismiss" type="button" data-i18n="notNow">
+            Inte nu
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
